@@ -1,0 +1,4 @@
+[submodule "packages/MagicSim"]
+	path = packages/MagicSim
+	url = https://github.com/luhr2003/MagicSim.git
+	branch = proj/spatial
